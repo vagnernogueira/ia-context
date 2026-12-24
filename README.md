@@ -1,27 +1,5 @@
-# IA CONTEXT Core Kit
+# IA Context Core Kit (descontinuado)
 
-## Objetivo
+O catálogo [agent-skills](https://github.com/vagnernogueira/agent-skills) substitui este kit. Consulte o guia de instalação do catálogo para distribuir skills com o skillctl. Mantenha as convenções de cada projeto no respectivo AGENTS.md.
 
-Este diretório contém o núcleo **genérico e reutilizável** para uso em qualquer projeto.
-
-## Arquivos principais
-
-- `rules.md`: regras normativas e guardrails universais.
-- `workflow.md`: fluxo operacional padrão de execução.
-- `output-contracts.md`: formato de saída esperado.
-
-## Referência importante
-
-As `skills/` ou **playbooks operacionais reutilizáveis** encontram-se em diretório um nível acima deste (`ia-context/skills`).
-
-## Ordem de leitura recomendada
-
-1. `rules.md`
-2. `workflow.md`
-3. `output-contracts.md`
-4. `skills/*` (quando aplicável)
-
-## Regras de uso
-
-- Este núcleo não substitui contexto específico do projeto.
-- Sempre combinar com `project-overlay/*` quando disponível.
+Os arquivos desta revisão documentam o fluxo antigo. O Makefile de sincronização via Git subtree permanece apenas como registro histórico.
